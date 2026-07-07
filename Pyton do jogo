@@ -1,0 +1,59 @@
+import random
+while True:
+    print ("olá humano! esse é um jogo que eu decido um numero e você chuta o número até acertar,escolha uma dificuldade! as dificuldades são facil que são de 0 a 10,a medio de 0 a 100 e o dificil que é de 0 a 1000 e o impossivel que é de 0 a 10.000,boa sorte!                                                     ")
+    dificuldade = input()
+    #dificuldades
+    if dificuldade == "facil":
+        numero = random.randint(0, 10)
+    
+    if dificuldade == "medio":
+        numero = random.randint(0, 100)
+
+    if dificuldade == "dificil":
+        numero = random.randint(0, 1000)
+    
+    if dificuldade == "impossivel":
+        numero = random.randint(0, 10000)
+    print ("PERFEITO! agora dê um chute e tente acertar o numero que direi se o numero é maior ou se ele é menor                                 ")
+
+    while True:
+        chute = int(input())
+
+        if chute > numero:
+            print("O número é menor!")
+
+        if chute < numero:
+            print("O número é maior!")
+import random
+while True:
+    print ("olá humano! esse é um jogo que eu decido um numero e você chuta o número até acertar,escolha uma dificuldade! as dificuldades são facil que são de 0 a 10,a medio de 0 a 100 e o dificil que é de 0 a 1000 e o impossivel que é de 0 a 10.000,boa sorte!                                                     ")
+    dificuldade = input()
+    #dificuldades
+    if dificuldade == "facil":
+        numero = random.randint(0, 10)
+    
+    if dificuldade == "medio":
+        numero = random.randint(0, 100)
+
+    if dificuldade == "dificil":
+        numero = random.randint(0, 1000)
+    
+    if dificuldade == "impossivel":
+        numero = random.randint(0, 10000)
+    print ("PERFEITO! agora dê um chute e tente acertar o numero que direi se o numero é maior ou se ele é menor                                 ")
+
+    while True:
+        chute = int(input())
+
+        if chute > numero:
+            print("O número é menor!")
+
+        if chute < numero:
+            print("O número é maior!")
+
+        if chute == numero:
+            print("Você acertou!")
+            break
+        if chute == numero:
+            print("Você acertou!")
+            break
